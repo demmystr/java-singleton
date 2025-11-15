@@ -1,0 +1,17 @@
+# Ignore compiled class files
+*.class
+
+# Ignore output/build directories
+/out/
+/bin/
+/target/
+
+# Ignore IDE-specific files
+.idea/
+*.iml
+
+# VSCode
+.vscode/
+
+# MacOS system files
+.DS_Store
